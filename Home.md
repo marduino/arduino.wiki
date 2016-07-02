@@ -6,7 +6,6 @@ Pins:
 -2 and 3 of the IR receiver are in GND and +5 respectively
 -1 of the IR receiver is connected through a 220-ohm resistor to pin 2 of the Arduino
 -A green led is placed across pin 13 and GND on the Arduino to show when it is waiting for data
-
 A quick summary of the Sony TV protocol:
 -The whole set is 13 pulses long
 -The first pulse, the start pulse, lasts about 2.4 ms (2400 microseconds)
